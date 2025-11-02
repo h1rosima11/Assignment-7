@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment #7 — jQuery (Selectors, Effects, Animations)</title>
+  <link rel="stylesheet" href="styles.css" />
+  
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <h1>Assignment #7 — jQuery</h1>
+      <p>Student: <strong>Magzhan Mukhambet</strong> • Group: <strong>MT 2404</strong></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- PART 1: Getting Started -->
+    <section class="card" id="p1">
+      <h2>Part 1 — Getting Started with jQuery</h2>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 0 — Setup</h3>
+          <p>Open DevTools console to see: <code>jQuery is ready!</code></p>
+          <button id="t0-console">Print Ready Again</button>
+        </div>
+
+        <div class="col">
+          <h3>Task 1 — Selectors &amp; CSS</h3>
+          <div id="t1-box" class="demo-box">
+            <p class="t1-text">This is a <em>demo</em> paragraph.</p>
+            <p class="t1-text">Second paragraph for class selector.</p>
+          </div>
+          <div class="btns">
+            <button id="t1-id">Change by ID</button>
+            <button id="t1-class">Change by Class</button>
+            <button id="t1-tag">Change by Tag</button>
+            <button id="t1-css">Apply CSS</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 2: Effects -->
+    <section class="card" id="p2">
+      <h2>Part 2 — jQuery Effects</h2>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 2 — Visibility Methods</h3>
+          <p id="t2-p">This paragraph will be shown/hidden/toggled.</p>
+          <div class="btns">
+            <button id="t2-hide">Hide</button>
+            <button id="t2-show">Show</button>
+            <button id="t2-toggle">Toggle</button>
+          </div>
+        </div>
+
+        <div class="col">
+          <h3>Task 3 — Fade Methods</h3>
+          <img id="t3-img" src="https://optim.tildacdn.pro/tild3966-3235-4434-b730-653434643831/-/resize/480x/-/format/webp/photo.png.webp" class="thumb" />
+          <div class="btns">
+            <button id="t3-in">fadeIn</button>
+            <button id="t3-out">fadeOut</button>
+            <button id="t3-toggle">fadeToggle</button>
+          </div>
+        </div>
+      </div>
+
+      <h3>Task 4 — Slide Methods</h3>
+      <div class="btns">
+        <button id="t4-up" class="secondary">Slide Up</button>
+        <button id="t4-down" class="secondary">Slide Down</button>
+        <button id="t4-toggle" class="secondary">Slide Toggle</button>
+      </div>
+      <div id="t4-panel" class="panel">
+        <p>This panel slides up/down with jQuery.</p>
+      </div>
+      
+    </section>
+
+    <!-- PART 3: DOM Manipulation -->
+    <section class="card" id="p3">
+      <h2>Part 3 — DOM Manipulation with jQuery</h2>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 5 — Add &amp; Remove Elements</h3>
+          <ul id="t5-list" class="list">
+            <li>Item A</li>
+            <li>Item B</li>
+          </ul>
+          <div class="btns">
+            <button id="t5-prepend">Prepend</button>
+            <button id="t5-append">Append</button>
+            <button id="t5-remove">Remove Last</button>
+          </div>
+        </div>
+
+        <div class="col">
+          <h3>Task 6 — Modifying Attributes</h3>
+          <img id="t6-img" src="https://static.tildacdn.com/tild3131-6636-4134-b334-313766346662/Frame_49.png" alt="attr demo" class="thumb" />
+          <p><a id="t6-link" href="https://api.jquery.com" target="_blank" rel="noopener">Open jQuery API</a></p>
+          <div class="btns">
+            <button id="t6-change-img">Change Image</button>
+            <button id="t6-change-link">Change Link</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 7 — Form Interaction</h3>
+          <form id="t7-form" action="#" onsubmit="return false;">
+            <label>Name
+              <input id="t7-name" type="text" placeholder="Your name" />
+            </label>
+            <label>Email
+              <input id="t7-email" type="email" placeholder="you@example.com" />
+            </label>
+          </form>
+          <div class="live">
+            <p>Live Name: <strong id="t7-live-name">(empty)</strong></p>
+            <p>Live Email: <strong id="t7-live-email">(empty)</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 4: Animations -->
+    <section class="card" id="p4">
+      <h2>Part 4 — Animations</h2>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 8 — Basic Animation</h3>
+          <div id="t8-box" class="anim-box"></div>
+          <div class="btns">
+            <button id="t8-animate">Animate Size/Move</button>
+            <button id="t8-reset" class="secondary">Reset</button>
+          </div>
+        </div>
+
+        <div class="col">
+          <h3>Task 9 — Sequential Animations</h3>
+          <div id="t9-box" class="anim-box"></div>
+          <div class="btns">
+            <button id="t9-run">Run Sequence</button>
+            <button id="t9-reset" class="secondary">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 10 — Combined Animation</h3>
+          <div id="t10-box" class="anim-box"></div>
+          <div class="btns">
+            <button id="t10-run">Combine (opacity/size/move)</button>
+            <button id="t10-reset" class="secondary">Reset</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 5: Mini Project -->
+    <section class="card" id="p5">
+      <h2>Part 5 — Mini Project: Image Gallery</h2>
+      <div class="gallery">
+        <div class="gallery-main">
+          <img id="g-main" src="https://picsum.photos/seed/gal1/640/360" alt="main" />
+        </div>
+        <div class="gallery-thumbs">
+          <img class="g-thumb" src="https://picsum.photos/seed/gal1/160/90" data-full="https://picsum.photos/seed/gal1/640/360" alt="t1" />
+          <img class="g-thumb" src="https://picsum.photos/seed/gal2/160/90" data-full="https://picsum.photos/seed/gal2/640/360" alt="t2" />
+          <img class="g-thumb" src="https://picsum.photos/seed/gal3/160/90" data-full="https://picsum.photos/seed/gal3/640/360" alt="t3" />
+          <img class="g-thumb" src="https://picsum.photos/seed/gal4/160/90" data-full="https://picsum.photos/seed/gal4/640/360" alt="t4" />
+        </div>
+      </div>
+      <div class="btns">
+        <button id="g-fade-thumbs">Fade Thumbs</button>
+        <button id="g-show-thumbs">Show Thumbs</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>© 2025 AITU • Magzhan Mukhambet</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
